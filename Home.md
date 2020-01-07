@@ -1,12 +1,15 @@
 > OBBIETTIVI
+
 Gli obiettivi di questa esercitazione erano la completa comprensione del codice fornito dal professore. Una Chat TCP che ha la funzione di far comunicare due o piu' Client tra di loro attraverso un Server.
 
 > CONCETTI REALIZZAZIONE CHAT
+
 I concetti per realizzare la chat sono:
 1. Il client una volta connesso al server deve rimanere in ascolto perché il server potrebbe inviare messaggi di qualche altro utente in qualsiasi momento;
 2. Il server una volta ricevuto un messaggio da un client/utente deve quindi inoltrarlo a tutti gli utenti connessi alla CHAT;
 
 > COMPOSIZIONE CHAT
+
 Per svolgere l'esercitazione ho utilizzato _**TOT**_ classi di cui **_TOT _**per il client (.....)  e _**TOT **_per il server (.....)
 
 > TEORIA
