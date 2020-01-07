@@ -10,7 +10,7 @@ I concetti per realizzare la chat sono:
 
 > COMPOSIZIONE CHAT
 
-Per svolgere l'esercitazione ho utilizzato _**TOT**_ classi di cui  _**TOT**_ per il client (.....)  e  _**TOT**_ per il server (.....)
+Per svolgere l'esercitazione ho utilizzato _**TOT**_ classi di cui  **_TOT_** per il client (.....)  e  _**TOT**_ per il server (.....)
 
 > TEORIA
 
