@@ -1,6 +1,7 @@
 > OBBIETTIVI
 
-Gli obiettivi di questa esercitazione erano la completa comprensione del codice fornito dal professore. Una Chat TCP che ha la funzione di far comunicare due o piu' Client tra di loro attraverso un Server.
+* Gli obiettivi di questa esercitazione erano la completa comprensione del codice fornito dal professore. 
+* Una Chat TCP che ha la funzione di far comunicare due o piu' Client tra di loro attraverso un Server.
 
 > CONCETTI REALIZZAZIONE CHAT
 
