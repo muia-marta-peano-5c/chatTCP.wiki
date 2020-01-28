@@ -16,10 +16,10 @@ I concetti per realizzare la chat sono:
 
 Per svolgere l'esercitazione ho creato 2 progetti utilizzando 2 classi per il client (ClientTesto, Listener) e 2 per il server (ServerTCP, SocketWorker)
 
-* ClientTesto: si occupa di
-* Listener: si occupa di
-* ServerTCP: si occupa di
-* SocketWorker: si occupa di
+* ClientTesto: si occupa di connettersi al server usando i socket 
+* Listener: si occupa di ricevere tutti i dati che il server invia
+* ServerTCP: si occupa di attenere le richieste di connessione dei client
+* SocketWorker: si occupa di gestire la connessione di un Client al Server
 
 > ### TEORIA
 
