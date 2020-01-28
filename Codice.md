@@ -4,9 +4,7 @@
 
 **`ClientTesto`**
 
-ClientTesto.java e' il programma per connettersi ad un Server usando i socket
-ed inviare il testo ricevuto dalla linea di comando.
-Utilizza una "Thread" per l'ascolto dei messaggi provenienti dal Server.
+ClientTesto.java e' il programma per connettersi ad un Server usando i socket ed inviare il testo ricevuto dalla linea di comando. Utilizza una "Thread" per l'ascolto dei messaggi provenienti dal Server.
 
 * prendi l'indirizzo IP del server dalla linea di comando
 * creazione socket 
@@ -22,3 +20,8 @@ Utilizza una "Thread" per l'ascolto dei messaggi provenienti dal Server.
 * scrittura del messaggio da spedire nel socket 
 * solo se c'è qualcosa di valorizzato
 * chiusura socket
+
+**`Listener`**
+
+Listener e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server.
+In questo caso il client riceve il testo e lo scrive su terminale, nel caso in cui riceva "Bye." chiude il socket e termina il client
