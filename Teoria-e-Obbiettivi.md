@@ -14,12 +14,13 @@ I concetti per realizzare la chat sono:
 
 > ### COMPOSIZIONE CHAT
 
-Per svolgere l'esercitazione ho creato 2 progetti utilizzando 2 classi per il client (.....)  e 2 per il server (.....)
+Per svolgere l'esercitazione ho creato 2 progetti utilizzando 2 classi per il client (ClientTesto, Listener) e 2 per il server (ServerTCP, SocketWorker)
 
-* 
-* 
-* 
-* 
+* ClientTesto: si occupa di
+* Listener: si occupa di
+* ServerTCP: si occupa di
+* SocketWorker: si occupa di
+
 > ### TEORIA
 
 _**PROTOCOLLO TCP**_
